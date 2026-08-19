@@ -63,7 +63,7 @@ PQC can be important for:
 ## 📄 Presentation
 
 **[View / Download the Post-Quantum Cryptography Presentation](https://github.com/vaishali-makwana-623/Post-Quantum-Cryptography/raw/refs/heads/main/Post-Quantom-Cryptography.pdf)**
-
+[📄 View Presentation](https://github.com/vaishali-makwana-623/Post-Quantum-Cryptography/blob/main/Post-Quantom-Cryptography.pdf)
 ## 🛠️ Concepts Used
 
 * Quantum Computing
